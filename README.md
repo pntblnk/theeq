@@ -1,0 +1,2 @@
+# theeq
+Build for equalizer. 
